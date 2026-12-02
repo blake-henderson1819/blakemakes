@@ -12,6 +12,16 @@ tags: [robotics, controls]
 
 ## Update log
 
+### Update · Dec 1, 2026
+
+#### Imitation training my robotic arm
+
+<figure style="margin:1.5rem 0">
+<div style="position:relative;aspect-ratio:16/9;margin:0"><iframe src="https://www.youtube.com/embed/rBrg6wawhkw?iv_load_policy=3&amp;rel=0" title="Imitation training my robotic arm" style="position:absolute;inset:0;width:100%;height:100%;border:1px solid var(--ink)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+</figure>
+
+I trained a model to get the robotic arm to pick up a sock and put it in a box.
+
 ### Update · Nov 24, 2026
 
 #### Arm mounted, driving around
