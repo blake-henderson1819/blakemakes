@@ -4,6 +4,7 @@ date: 2026-11-01
 summary: "Insulated grow chambers with temperature and humidity controllers for fruiting mushrooms."
 cover: /images/projects/fruiting-chambers/chambers-exterior.webp
 video: ""
+pinned: 1001   # homepage tile order (lower = first)
 featured: false
 tags: [fabrication, controls]
 ---

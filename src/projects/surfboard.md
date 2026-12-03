@@ -3,7 +3,7 @@ title: "Motorized Surfboard"
 date: 2026-09-01
 summary: "A remote-controlled, LiPo-powered surfboard I built after paddling gave me shoulder pain."
 cover: /images/projects/surfboard/thruster-mounted.webp
-pinned: false
+pinned: 1000   # homepage tile order (lower = first)
 featured: false
 tags: []
 ---
