@@ -2,7 +2,7 @@
 # PLACEHOLDER TEMPLATE — copy this file, rename it, and replace every [PLACEHOLDER].
 title: "Autonomous Combat Robot"
 wip: true
-date: 2026-09-01
+date: 2026-10-01
 repo: https://github.com/blake-henderson1819/exterminate
 summary: "Computer vision autonomous combat robot."
 homeVideo: https://www.youtube.com/embed/sxFob8HbFJE?iv_load_policy=3&rel=0

@@ -1,6 +1,6 @@
 ---
 title: "Custom Built Self-Regulating Fruiting Chambers"
-date: 2026-11-01
+date: 2026-09-01
 summary: "Insulated grow chambers with temperature and humidity controllers for fruiting mushrooms."
 cover: /images/projects/fruiting-chambers/chambers-exterior.webp
 video: ""
