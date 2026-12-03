@@ -6,6 +6,7 @@ summary: "A self-balancing hoverboard base with an SO-101 robotic arm on top."
 cover: /images/projects/self-balancing-humanoid/arm-on-base.webp
 cardImage: /images/projects/self-balancing-humanoid/arm-on-base.webp
 video: ""
+pinned: 1   # homepage tile order (lower = first)
 featured: false
 tags: [robotics, controls]
 ---

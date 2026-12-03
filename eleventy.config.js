@@ -4,7 +4,7 @@ export default function (eleventyConfig) {
 
   // All Markdown files in src/projects/ become the "projects" collection, newest first
   eleventyConfig.addCollection("projects", (api) =>
-    api.getFilteredByGlob("src/projects/*.md").sort((a, b) => (b.data.pinned ? 1 : 0) - (a.data.pinned ? 1 : 0) || b.date - a.date)
+    api.getFilteredByGlob("src/projects/*.md").sort((a, b) => { const r = d => typeof d.pinned === "number" ? d.pinned : (d.pinned ? 50 : 999); return r(a.data) - r(b.data) || b.date - a.date; })
   );
 
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
