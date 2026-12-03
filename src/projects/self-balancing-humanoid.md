@@ -13,6 +13,16 @@ tags: [robotics, controls]
 
 ## Update log
 
+### Update · Dec 3, 2026
+
+#### Drive demo
+
+<figure style="margin:1.5rem 0">
+<div style="position:relative;aspect-ratio:16/9;margin:0"><iframe src="https://www.youtube.com/embed/XzUfynQ0RLw?iv_load_policy=3&amp;rel=0" title="Drive demo" style="position:absolute;inset:0;width:100%;height:100%;border:1px solid var(--ink)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+</figure>
+
+Here's the robot rolling around, balancing on two independent PID loops while I drive it from a remote-control web app.
+
 ### Update · Dec 1, 2026
 
 #### Imitation training my robotic arm
