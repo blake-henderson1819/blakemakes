@@ -14,6 +14,16 @@ tags: [robotics, controls]
 
 ## Update log
 
+### Update · Dec 8, 2026
+
+#### I let ChatGPT control my robotic arm
+
+<figure style="margin:1.5rem 0">
+<div style="position:relative;aspect-ratio:16/9;margin:0"><iframe src="https://www.youtube.com/embed/zQ0V4aAfdVc?iv_load_policy=3&amp;rel=0" title="I let ChatGPT control my robotic arm" style="position:absolute;inset:0;width:100%;height:100%;border:1px solid var(--ink)" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+</figure>
+
+I connected ChatGPT to my robotic arm using ORAH (Open Robotics Agent Harness) and prompted it to zero-shot stacking objects into a tower.
+
 ### Update · Dec 5, 2026
 
 #### Simulating the robot in MuJoCo
