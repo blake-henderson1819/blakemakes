@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Resume
+summary: Resume of Blake Henderson, engineering student at Oregon State.
+permalink: /resume/
+---
+{%- set pdf = "/resume/Blake-Henderson-Resume.pdf" -%}
+<section class="resume wrap" aria-labelledby="resume-h">
+  <header class="resume__head">
+    <h1 id="resume-h">Resume</h1>
+    <p class="resume__links mono"><a href="{{ pdf }}" download>Download PDF</a><a href="{{ pdf }}">Open in browser</a></p>
+  </header>
+  <object class="resume__pdf" data="{{ pdf }}" type="application/pdf" aria-label="{{ site.name }} resume (PDF)">
+    <p>Your browser can't show the PDF here. <a href="{{ pdf }}">Open the resume (PDF)</a> instead.</p>
+  </object>
+</section>

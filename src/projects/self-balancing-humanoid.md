@@ -8,6 +8,7 @@ cardImage: /images/projects/self-balancing-humanoid/arm-on-base.webp
 video: ""
 pinned: 1   # homepage tile order (lower = first)
 featured: false
+permalink: /projects/hoverbot/
 tags: [robotics, controls]
 ---
 
